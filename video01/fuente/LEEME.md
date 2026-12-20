@@ -17,3 +17,7 @@ ffmpeg -i voice.wav -ar 48000 -ac 1 voice48.wav && python3 audio.py
 ffmpeg -framerate 30 -i frames/f%05d.jpg -i mix.wav -c:v libx264 -crf 19 -pix_fmt yuv420p -c:a aac -b:a 192k -af loudnorm=I=-14:TP=-1.5 -shortest final.mp4
 ```
 Para cambiar textos de pantalla o escenas, editar `anim.js`; la narración está en `segments.json`.
+
+## Versión ElevenLabs (recomendada)
+- Voz: «Aaron Abad – Storyteller en Castellano» (ElevenLabs, modelo eleven_v4), una sola toma: `../narracion_elevenlabs_aaron_abad.mp3`.
+- `align.py <audio.wav>` corta la toma en los 36 segmentos (silencios + duraciones esperadas) y reescribe `timeline.json`/`timeline.js`; después `node render.js`, `audio.py` y ffmpeg como arriba (con ese audio como `voice.wav`).
