@@ -33,7 +33,7 @@ while b<LOGO:
     add(pulse,b,kick*0.6); add(pulse,b+beat/2,hat); b+=beat
 lvl_p=np.interp(t,[0,SC['s04']['start']-0.01,SC['s04']['start'],SC['n1']['start'],SC['s11']['end'],SC['s12']['start'],SC['s15']['start'],LOGO,END],[0,0,0.8,1.0,1.1,0.4,0.4,0.0,0.0])
 lvl_d=np.interp(t,[0,0.6,SC['s04']['start'],SC['s12']['start'],LOGO,END],[0,0.7,1.0,0.7,0.6,0.0])
-mus=drone*0.2*lvl_d+pad*lvl_d+pulse*lvl_p*0.5
+mus=pulse*lvl_p*0.5
 # music cut 0.5 s before the twist ("Pero hay truco")
 q=SC['s12']['start']; g=np.ones(N); g[(t>q-0.5)&(t<q+0.05)]=0; g=np.convolve(g,np.ones(480)/480,'same'); mus*=g
 # sfx
@@ -42,7 +42,6 @@ k=0.0
 while k<2.2: add(sfx,k,click(2600,0.12)); k+=0.09
 for i in range(3): add(sfx,[SC['s02']['start'],rel('s02',1)-0.05,rel('s02',2)-0.05][i],whoosh(0.45,0.35))
 for i in range(3): add(sfx,[SC['s02']['start'],rel('s02',1),rel('s02',2)][i]+0.6,click(900,0.3))
-add(sfx,SC['s03']['start'],sosfilt(butter(2,[200,900],btype='band',fs=SR,output='sos'),rs.standard_normal(int(6*SR)))*np.sin(np.pi*np.arange(int(6*SR))/(6*SR))*0.15)
 for kk in ['n1','n2','n3','n4']: add(sfx,SC[kk]['start'],bass_hit(0.8))
 add(sfx,SC['s06']['start']+0.4,bass_hit(0.35))
 # lock click + coin

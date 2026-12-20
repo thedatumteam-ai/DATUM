@@ -50,6 +50,26 @@ S.s02 = (t, lt, d) => {
   rotulo(lt, tags.map((s, i) => ({ at: items[i][3] + 0.6, text: s, size: 46, color: i === cur ? GOLD : '#fff' })));
 };
 
+
+function lieFlag(cx, cy, w, k) {
+  if (k <= 0) return; const h = w * 0.6;
+  ctx.save(); ctx.translate(cx, cy); const s = lerp(1.4, 1, k); ctx.scale(s, s); ctx.globalAlpha = clamp(k * 1.5);
+  const wave = (x) => Math.sin(x / w * 6 + performance.now() * 0) * 0;
+  ctx.shadowColor = 'rgba(0,0,0,0.8)'; ctx.shadowBlur = 30;
+  ctx.fillStyle = '#002B7F'; ctx.fillRect(-w / 2, -h / 2, w, h / 2);
+  ctx.fillStyle = '#CE1126'; ctx.fillRect(-w / 2, 0, w, h / 2); ctx.shadowBlur = 0;
+  // crown (simplified) in upper hoist
+  const x0 = -w / 2 + w * 0.2, y0 = -h / 4, c = w * 0.11;
+  ctx.fillStyle = '#FFD83D'; ctx.strokeStyle = '#000'; ctx.lineWidth = Math.max(1.5, w * 0.006);
+  ctx.beginPath(); ctx.moveTo(x0 - c, y0 + c * 0.55); ctx.lineTo(x0 + c, y0 + c * 0.55); ctx.lineTo(x0 + c * 0.95, y0 + c * 0.35);
+  ctx.quadraticCurveTo(x0 + c * 1.1, y0 - c * 0.5, x0 + c * 0.35, y0 - c * 0.55); ctx.quadraticCurveTo(x0 + c * 0.15, y0 - c * 0.85, x0, y0 - c * 0.8);
+  ctx.quadraticCurveTo(x0 - c * 0.15, y0 - c * 0.85, x0 - c * 0.35, y0 - c * 0.55); ctx.quadraticCurveTo(x0 - c * 1.1, y0 - c * 0.5, x0 - c * 0.95, y0 + c * 0.35); ctx.closePath(); ctx.fill(); ctx.stroke();
+  ctx.fillRect(x0 - c, y0 + c * 0.45, c * 2, c * 0.25); ctx.strokeRect(x0 - c, y0 + c * 0.45, c * 2, c * 0.25);
+  ctx.beginPath(); ctx.arc(x0, y0 - c * 1.0, c * 0.14, 0, 7); ctx.fill(); ctx.stroke();
+  ctx.fillRect(x0 - c * 0.04, y0 - c * 1.35, c * 0.08, c * 0.25);
+  ctx.strokeStyle = `rgba(${GOLD_RGB},0.9)`; ctx.lineWidth = 3; ctx.strokeRect(-w / 2, -h / 2, w, h);
+  ctx.restore();
+}
 S.s03 = (t, lt, d) => {
   bg(); tacticalGrid(t, 0.04);
   const k = eio(clamp(lt / (d * 0.75)));
@@ -62,6 +82,7 @@ S.s03 = (t, lt, d) => {
   geoLabel(p, k > 0.6 ? 9.0 : 8.2, k > 0.6 ? 47.05 : 46.9, 'SUIZA', { size: 46, ls: 8, color: 'rgba(255,255,255,0.65)' });
   geoLabel(p, k > 0.6 ? 9.95 : 13.5, k > 0.6 ? 47.3 : 47.5, 'AUSTRIA', { size: 46, ls: 8, color: 'rgba(255,255,255,0.65)' });
   if (k < 0.5) { geoLabel(p, 10.4, 51.2, 'ALEMANIA', { size: 34, ls: 6, color: 'rgba(255,255,255,0.35)' }); geoLabel(p, 2.5, 46.8, 'FRANCIA', { size: 34, ls: 6, color: 'rgba(255,255,255,0.35)' }); geoLabel(p, 12.5, 43.2, 'ITALIA', { size: 34, ls: 6, color: 'rgba(255,255,255,0.35)' }); }
+  lieFlag(540, 640, 300, eo((lt - 0.55) / 0.3));
   rotulo(lt, [{ at: 0.05, text: 'LIECHTENSTEIN', color: GOLD, size: 64 }, { at: rel('s03', 1) + 1.2, text: 'SOLO 160 KM²', size: 56 }]);
 };
 
@@ -105,7 +126,6 @@ S.s04 = (t, lt, d) => {
     box(330, 500, 420, 230); label(540, 600, '2.º', { size: 140, color: GOLD, a: k }); label(540, 690, 'MÁS RICO POR HABITANTE', { size: 30, ls: 3, color: '#fff', a: k });
   }
   rotulo(lt, [{ at: 0.05, text: 'DE CAMPESINOS POBRES', color: GOLD, size: 54 }, { at: c1 + 0.1, text: '2.º PAÍS MÁS RICO DEL MUNDO', size: 50 }]);
-  tag('ILUSTRACIÓN');
 };
 
 S.s05 = (t, lt, d) => {
@@ -202,7 +222,6 @@ S.s08 = (t, lt, d) => {
   }
   ctx.restore();
   rotulo(lt, [{ at: 0.05, text: '2. IMPUESTOS BAJOS', color: GOLD, size: 60 }, { at: st, text: 'SOCIEDADES: 12,5 %', size: 52 }]);
-  tag('ILUSTRACIÓN');
 };
 
 S.s09 = (t, lt, d) => {
@@ -228,7 +247,6 @@ S.s09 = (t, lt, d) => {
   if (lt > c1) label(540, 1300, 'LGT · BANCO DE LA FAMILIA DEL PRÍNCIPE', { size: 34, ls: 2, color: '#fff', a: eo((lt - c1) / 0.3) });
   if (lt > c2) { box(220, 1100, 640, 150); label(540, 1150, '+300.000 MILLONES', { size: 70, color: GOLD, a: eo((lt - c2) / 0.3) }); label(540, 1215, 'DE FRANCOS DE SUS CLIENTES', { size: 28, ls: 3, color: '#fff', a: eo((lt - c2) / 0.3) }); }
   rotulo(lt, [{ at: 0.05, text: '3. BANCA PRIVADA', color: GOLD, size: 60 }]);
-  tag('ILUSTRACIÓN');
 };
 
 S.s10 = (t, lt, d) => {
@@ -253,7 +271,6 @@ S.s10 = (t, lt, d) => {
     label(cx, cy, '+40 %', { size: 56, color: GOLD });
   }
   rotulo(lt, [{ at: 0.05, text: '4. INDUSTRIA', color: GOLD, size: 60 }, { at: rel('s10', 1), text: 'MUY ESPECIALIZADA', size: 50 }, { at: c2, text: '+40 % DE LA ECONOMÍA', size: 50 }]);
-  tag('ILUSTRACIÓN');
 };
 
 S.s11 = (t, lt, d) => {
@@ -275,7 +292,6 @@ S.s11 = (t, lt, d) => {
   label(540, 580, 'HILTI', { size: 150, ls: 20, color: '#fff', a: k });
   box(230, 1100, 620, 160); label(540, 1160, '+6.000 M CHF', { size: 80, color: GOLD, a: eo((lt - 1.5) / 0.3) }); label(540, 1225, 'DE VENTAS AL AÑO', { size: 30, ls: 4, color: '#fff', a: eo((lt - 1.5) / 0.3) });
   rotulo(lt, [{ at: 0.05, text: 'HECHO EN LIECHTENSTEIN', color: GOLD, size: 54 }]);
-  tag('ILUSTRACIÓN');
 };
 
 S.s12 = (t, lt, d) => {
@@ -357,7 +373,6 @@ S.s15 = (t, lt, d) => {
   label(540, 480, '¿TE IRÍAS', { size: 140, color: '#fff', a: eo(lt / 0.3) });
   label(540, 640, 'A VIVIR ALLÍ?', { size: 140, color: GOLD, a: eo((lt - 0.15) / 0.3) });
   label(540, 1470, 'Fuentes: Oficina de Estadística de Liechtenstein, Gobierno de Liechtenstein y Banco Mundial (2023-2024)', { size: 20, font: 'Inter', w: 600, color: 'rgba(255,255,255,0.6)' });
-  tag('ILUSTRACIÓN');
 };
 S.logo = (t, lt, d) => {
   ctx.fillStyle = '#000'; ctx.fillRect(0, 0, W, H);

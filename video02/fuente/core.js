@@ -215,7 +215,7 @@ function subtitles(t) {
   const shown = c.filter(o => t >= o.t);
   const widths = c.map(o => ctx.measureText(o.w.toUpperCase()).width);
   const total = widths.reduce((a, b) => a + b, 0) + 22 * (c.length - 1);
-  let x = 540 - total / 2; const y = 1380;
+  let x = 540 - total / 2; const y = 1480;
   c.forEach((o, i) => {
     if (t >= o.t) {
       const k = eo((t - o.t) / 0.15); const txt = o.w.toUpperCase();
