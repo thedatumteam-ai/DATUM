@@ -1,0 +1,222 @@
+[
+{
+"scene": "s1",
+"d": "El *20 *de *noviembre, *tres *misiles rusos cayeron en *Polonia, un país de la *OTAN.",
+"s": "El veinte de noviembre, tres misiles rusos cayeron en Polonia, un país de la OTAN.",
+"p": 0.2
+},
+{
+"scene": "s2",
+"d": "Y según más de *600 *expertos, ni siquiera es el mayor peligro.",
+"s": "Y según más de seiscientos expertos, ni siquiera es el mayor peligro.",
+"p": 0.3
+},
+{
+"scene": "s3",
+"d": "Estos son los *cuatro *escenarios que más les preocupan.",
+"s": "Estos son los cuatro escenarios que más les preocupan.",
+"p": 0.35
+},
+{
+"scene": "n4",
+"d": "*Cuatro.",
+"s": "Cuatro.",
+"p": 0.35
+},
+{
+"scene": "s4a",
+"d": "El mar de *China *Meridional.",
+"s": "El mar de China Meridional.",
+"p": 0.2
+},
+{
+"scene": "s4a",
+"d": "Los guardacostas chinos lanzan *cañonazos *de *agua contra barcos *filipinos.",
+"s": "Los guardacostas chinos lanzan cañonazos de agua contra barcos filipinos.",
+"p": 0.12
+},
+{
+"scene": "s4a",
+"d": "El último, a principios de *diciembre.",
+"s": "El último, a principios de diciembre.",
+"p": 0.3
+},
+{
+"scene": "s4b",
+"risk": 1,
+"d": "¿El riesgo?",
+"s": "¿El riesgo?",
+"p": 0.25
+},
+{
+"scene": "s4b",
+"d": "*Estados *Unidos ha dicho que su *tratado *de *defensa con *Filipinas cubre cualquier ataque armado contra sus barcos allí.",
+"s": "Estados Unidos ha dicho que su tratado de defensa con Filipinas cubre cualquier ataque armado contra sus barcos allí.",
+"p": 0.12
+},
+{
+"scene": "s4b",
+"d": "Un choque con muertos podría arrastrar a *Washington.",
+"s": "Un choque con muertos podría arrastrar a Washington.",
+"p": 0.4
+},
+{
+"scene": "n3",
+"d": "*Tres.",
+"s": "Tres.",
+"p": 0.35
+},
+{
+"scene": "s5a",
+"d": "*Rusia contra la *OTAN.",
+"s": "Rusia contra la OTAN.",
+"p": 0.2
+},
+{
+"scene": "s5a",
+"d": "En *2025, cazas de la OTAN derribaron *drones *rusos sobre *Polonia por *primera *vez en su historia.",
+"s": "En dos mil veinticinco, cazas de la OTAN derribaron drones rusos sobre Polonia por primera vez en su historia.",
+"p": 0.12
+},
+{
+"scene": "s5a",
+"d": "Y en *noviembre, esos misiles pasaron *tres *minutos en su cielo.",
+"s": "Y en noviembre, esos misiles pasaron tres minutos en su cielo.",
+"p": 0.3
+},
+{
+"scene": "s5b",
+"risk": 1,
+"d": "¿El riesgo?",
+"s": "¿El riesgo?",
+"p": 0.25
+},
+{
+"scene": "s5b",
+"d": "Si un ataque así mata a alguien, podría invocarse el *artículo *5:",
+"s": "Si un ataque así mata a alguien, podría invocarse el artículo cinco:",
+"p": 0.15
+},
+{
+"scene": "s5b",
+"d": "un ataque contra uno es un ataque *contra *todos.",
+"s": "un ataque contra uno es un ataque contra todos.",
+"p": 0.12
+},
+{
+"scene": "s5b",
+"d": "Solo se ha activado *una *vez, tras el *11-S.",
+"s": "Solo se ha activado una vez, tras el once ese.",
+"p": 0.4
+},
+{
+"scene": "n2",
+"d": "*Dos.",
+"s": "Dos.",
+"p": 0.35
+},
+{
+"scene": "s6a",
+"d": "*Taiwán.",
+"s": "Taiwán.",
+"p": 0.2
+},
+{
+"scene": "s6a",
+"d": "En *noviembre, *China rodeó la isla con más de *cien *barcos.",
+"s": "En noviembre, China rodeó la isla con más de cien barcos.",
+"p": 0.12
+},
+{
+"scene": "s6a",
+"d": "Sus maniobras ya ensayan cómo *bloquearla.",
+"s": "Sus maniobras ya ensayan cómo bloquearla.",
+"p": 0.3
+},
+{
+"scene": "s6b",
+"risk": 1,
+"d": "¿El riesgo?",
+"s": "¿El riesgo?",
+"p": 0.25
+},
+{
+"scene": "s6b",
+"d": "Una empresa taiwanesa fabrica más del *90% de los *chips más avanzados del mundo.",
+"s": "Una empresa taiwanesa fabrica más del noventa por ciento de los chips más avanzados del mundo.",
+"p": 0.12
+},
+{
+"scene": "s6b",
+"d": "Un bloqueo pondría en riesgo ese suministro para *todo *el *planeta.",
+"s": "Un bloqueo pondría en riesgo ese suministro para todo el planeta.",
+"p": 0.12
+},
+{
+"scene": "s6c",
+"d": "Y *Estados *Unidos *nunca ha aclarado si defendería la isla.",
+"s": "Y Estados Unidos nunca ha aclarado si defendería la isla.",
+"p": 0.4
+},
+{
+"scene": "n1",
+"d": "*Uno.",
+"s": "Uno.",
+"p": 0.35
+},
+{
+"scene": "s7a",
+"d": "*Irán. Y este *ya *está *pasando.",
+"s": "Irán. Y este ya está pasando.",
+"p": 0.2
+},
+{
+"scene": "s7a",
+"d": "El *28 *de *febrero, *Estados *Unidos e *Israel atacaron Irán y mataron a su *líder *supremo.",
+"s": "El veintiocho de febrero, Estados Unidos e Israel atacaron Irán y mataron a su líder supremo.",
+"p": 0.15
+},
+{
+"scene": "s7b",
+"d": "Desde entonces, el estrecho de *Ormuz, por donde pasa *una *quinta *parte del petróleo mundial, es *zona *de *guerra.",
+"s": "Desde entonces, el estrecho de Ormuz, por donde pasa una quinta parte del petróleo mundial, es zona de guerra.",
+"p": 0.12
+},
+{
+"scene": "s7b",
+"d": "En una sola semana de diciembre, al menos *doce *barcos fueron atacados.",
+"s": "En una sola semana de diciembre, al menos doce barcos fueron atacados.",
+"p": 0.3
+},
+{
+"scene": "s7c",
+"risk": 1,
+"d": "¿El riesgo?",
+"s": "¿El riesgo?",
+"p": 0.25
+},
+{
+"scene": "s7c",
+"d": "Que los países del *Golfo entren de lleno y arrastren a *otras *potencias.",
+"s": "Que los países del Golfo entren de lleno y arrastren a otras potencias.",
+"p": 0.4
+},
+{
+"scene": "s8",
+"d": "Ninguno de estos escenarios es *inevitable.",
+"s": "Ninguno de estos escenarios es inevitable.",
+"p": 0.15
+},
+{
+"scene": "s8",
+"d": "Pero el *Reloj *del *Apocalipsis nunca había estado tan cerca de la *medianoche.",
+"s": "Pero el Reloj del Apocalipsis nunca había estado tan cerca de la medianoche.",
+"p": 0.6
+},
+{
+"scene": "s8q",
+"d": "¿Cuál te preocupa *más?",
+"s": "¿Cuál te preocupa más?",
+"p": 0.5
+}
+]
