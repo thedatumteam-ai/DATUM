@@ -23,7 +23,7 @@ S.s01 = (t, lt, d) => {
   ctx.save(); ctx.translate(355, by - bh1 - 70); ctx.scale(z, z); label(0, 0, fmt(emp), { size: 84, color: GOLD }); ctx.restore();
   label(725, by - bh2 - 70, fmt(hab), { size: 72, color: '#fff' });
   label(355, by + 50, 'EMPLEOS', { size: 44, ls: 6, color: GOLD }); label(725, by + 50, 'HABITANTES', { size: 44, ls: 6, color: '#fff' });
-  label(540, by + 110, 'LIECHTENSTEIN · 2024', { size: 26, font: 'Inter', w: 600, ls: 3, color: 'rgba(255,255,255,0.55)' });
+  label(540, by + 110, 'DATOS DE 2024', { size: 26, font: 'Inter', w: 600, ls: 3, color: 'rgba(255,255,255,0.55)' });
   rotulo(lt, [{ at: 0.05, text: 'MÁS EMPLEOS', color: GOLD, size: 62 }, { at: 0.25, text: 'QUE HABITANTES', size: 56 }]);
 };
 
@@ -83,7 +83,7 @@ S.s03 = (t, lt, d) => {
   geoLabel(p, k > 0.6 ? 9.95 : 13.5, k > 0.6 ? 47.3 : 47.5, 'AUSTRIA', { size: 46, ls: 8, color: 'rgba(255,255,255,0.65)' });
   if (k < 0.5) { geoLabel(p, 10.4, 51.2, 'ALEMANIA', { size: 34, ls: 6, color: 'rgba(255,255,255,0.35)' }); geoLabel(p, 2.5, 46.8, 'FRANCIA', { size: 34, ls: 6, color: 'rgba(255,255,255,0.35)' }); geoLabel(p, 12.5, 43.2, 'ITALIA', { size: 34, ls: 6, color: 'rgba(255,255,255,0.35)' }); }
   lieFlag(540, 640, 300, eo((lt - 0.55) / 0.3));
-  rotulo(lt, [{ at: 0.05, text: 'LIECHTENSTEIN', color: GOLD, size: 64 }, { at: rel('s03', 1) + 1.2, text: 'SOLO 160 KM²', size: 56 }]);
+  rotulo(lt, [{ at: 0.6, text: 'LIECHTENSTEIN', color: GOLD, size: 64 }, { at: rel('s03', 1) + 1.2, text: 'SOLO 160 KM²', size: 56 }]);
 };
 
 S.s04 = (t, lt, d) => {

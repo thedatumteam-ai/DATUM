@@ -13,8 +13,8 @@ def add(buf,at,sig):
 def rel(scene,n): return [s for s in tl if s['scene']==scene][n]['t0']
 def bass_hit(amp=0.9):
     n=int(1.2*SR); x=np.arange(n)/SR; f=40+80*np.exp(-x/0.08)
-    s=np.sin(2*np.pi*np.cumsum(f)/SR)*np.exp(-x/0.35)+rs.standard_normal(n)*np.exp(-x/0.01)*0.3
-    return s*amp
+    s=np.sin(2*np.pi*np.cumsum(f)/SR)*np.exp(-x/0.12)+rs.standard_normal(n)*np.exp(-x/0.008)*0.2
+    return s*amp*0.6
 def whoosh(dur=0.5,amp=0.3):
     n=int(dur*SR); x=np.arange(n)/SR
     return sosfilt(butter(2,[1200,5000],btype='band',fs=SR,output='sos'),rs.standard_normal(n))*np.sin(np.pi*x/dur)**2*amp
@@ -33,7 +33,7 @@ while b<LOGO:
     add(pulse,b,kick*0.6); add(pulse,b+beat/2,hat); b+=beat
 lvl_p=np.interp(t,[0,SC['s04']['start']-0.01,SC['s04']['start'],SC['n1']['start'],SC['s11']['end'],SC['s12']['start'],SC['s15']['start'],LOGO,END],[0,0,0.8,1.0,1.1,0.4,0.4,0.0,0.0])
 lvl_d=np.interp(t,[0,0.6,SC['s04']['start'],SC['s12']['start'],LOGO,END],[0,0.7,1.0,0.7,0.6,0.0])
-mus=pulse*lvl_p*0.5
+mus=np.zeros(N)
 # music cut 0.5 s before the twist ("Pero hay truco")
 q=SC['s12']['start']; g=np.ones(N); g[(t>q-0.5)&(t<q+0.05)]=0; g=np.convolve(g,np.ones(480)/480,'same'); mus*=g
 # sfx
@@ -53,12 +53,10 @@ add(sfx,rel('s08',1)+1.2,bass_hit(0.5)[:int(0.5*SR)]+np.pad(click(300,0.6),(0,in
 # vault lock
 for i in range(3): add(sfx,SC['s09']['start']+0.3+i*0.15,click(500,0.35))
 # machinery rhythm in s10
-b=SC['s10']['start']
-while b<SC['s10']['end']: add(sfx,b,click(300,0.25)); add(sfx,b+beat/2,click(1800,0.08)); b+=beat
 # drill
 a=SC['s11']['start']; n2=int((SC['s11']['end']-a)*SR); x2=np.arange(n2)/SR
 drill=(np.sign(np.sin(2*np.pi*140*x2))*0.5+sosfilt(butter(2,[800,3000],btype='band',fs=SR,output='sos'),rs.standard_normal(n2)))*0.035*np.clip(x2/0.2,0,1)*np.clip((x2[-1]-x2)/0.2,0,1)
-add(sfx,a,drill); add(sfx,a+0.1,bass_hit(0.4))
+add(sfx,a+0.1,bass_hit(0.4))
 # twist hit
 add(sfx,q+0.05,bass_hit(0.9))
 # coins falling in s14
