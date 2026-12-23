@@ -1,0 +1,200 @@
+[
+{
+"scene": "hook",
+"d": "¿Sabes de verdad qué es el *capitalismo?",
+"s": "¿Sabes de verdad qué es el capitalismo?",
+"p": 0.25
+},
+{
+"scene": "hook",
+"d": "¿Y en qué se diferencia del *socialismo o del *comunismo?",
+"s": "¿Y en qué se diferencia del socialismo o del comunismo?",
+"p": 0.3
+},
+{
+"scene": "hook",
+"d": "Te lo explico con un ejemplo muy fácil: una *panadería.",
+"s": "Te lo explico con un ejemplo muy fácil: una panadería.",
+"p": 0.5
+},
+{
+"scene": "q",
+"d": "Toda economía tiene que responder a *dos *preguntas.",
+"s": "Toda economía tiene que responder a dos preguntas.",
+"p": 0.3
+},
+{
+"scene": "q",
+"d": "Una: ¿de *quién es la panadería?",
+"s": "Una: ¿de quién es la panadería?",
+"p": 0.25
+},
+{
+"scene": "q",
+"d": "Dos: ¿quién *decide cuánto pan se hace y a qué precio?",
+"s": "Dos: ¿quién decide cuánto pan se hace y a qué precio?",
+"p": 0.25
+},
+{
+"scene": "q",
+"d": "Según cómo respondas, tienes un sistema u otro.",
+"s": "Según cómo respondas, tienes un sistema u otro.",
+"p": 0.5
+},
+{
+"scene": "cap",
+"d": "En el *capitalismo, la panadería es *tuya.",
+"s": "En el capitalismo, la panadería es tuya.",
+"p": 0.25
+},
+{
+"scene": "cap",
+"d": "Tú pones el precio y te quedas con lo que ganas.",
+"s": "Tú pones el precio y te quedas con lo que ganas.",
+"p": 0.25
+},
+{
+"scene": "cap",
+"d": "Si tu pan es bueno y barato, la gente te compra a ti; si no, se va a la panadería de *enfrente.",
+"s": "Si tu pan es bueno y barato, la gente te compra a ti; si no, se va a la panadería de enfrente.",
+"p": 0.25
+},
+{
+"scene": "cap",
+"d": "Eso es el *mercado: la *oferta y la *demanda deciden.",
+"s": "Eso es el mercado: la oferta y la demanda deciden.",
+"p": 0.3
+},
+{
+"scene": "cap",
+"d": "Lo bueno: la *competencia empuja a mejorar e inventar.",
+"s": "Lo bueno: la competencia empuja a mejorar e inventar.",
+"p": 0.25
+},
+{
+"scene": "cap",
+"d": "Lo malo: quien tiene más dinero puede acumular cada vez más, y quien no puede pagar se queda *fuera.",
+"s": "Lo malo: quien tiene más dinero puede acumular cada vez más, y quien no puede pagar se queda fuera.",
+"p": 0.25
+},
+{
+"scene": "cap",
+"d": "*Estados *Unidos es el ejemplo más conocido.",
+"s": "Estados Unidos es el ejemplo más conocido.",
+"p": 0.5
+},
+{
+"scene": "com",
+"d": "Ahora, el *comunismo.",
+"s": "Ahora, el comunismo.",
+"p": 0.25
+},
+{
+"scene": "com",
+"d": "La idea de Marx era una sociedad sin ricos ni pobres, donde todo es *de *todos.",
+"s": "La idea de Marx era una sociedad sin ricos ni pobres, donde todo es de todos.",
+"p": 0.25
+},
+{
+"scene": "com",
+"d": "En la práctica, todas las panaderías pasan a ser del *Estado, y es el *Gobierno quien decide cuánto pan se hace y a qué precio.",
+"s": "En la práctica, todas las panaderías pasan a ser del Estado, y es el Gobierno quien decide cuánto pan se hace y a qué precio.",
+"p": 0.25
+},
+{
+"scene": "com",
+"d": "Así funcionaron la *Unión *Soviética, *Cuba o *Corea *del *Norte.",
+"s": "Así funcionaron la Unión Soviética, Cuba o Corea del Norte.",
+"p": 0.25
+},
+{
+"scene": "com",
+"d": "¿El problema? Si nadie compite, nadie tiene motivos para mejorar.",
+"s": "¿El problema? Si nadie compite, nadie tiene motivos para mejorar.",
+"p": 0.25
+},
+{
+"scene": "com",
+"d": "El resultado fue *escasez, colas para comprar comida y falta de *libertades.",
+"s": "El resultado fue escasez, colas para comprar comida y falta de libertades.",
+"p": 0.5
+},
+{
+"scene": "soc",
+"d": "El *socialismo está entre medias.",
+"s": "El socialismo está entre medias.",
+"p": 0.25
+},
+{
+"scene": "soc",
+"d": "Lo grande e importante, como las *fábricas, los *bancos o la *energía, pasa a ser de todos, gestionado por el Estado o por los propios trabajadores.",
+"s": "Lo grande e importante, como las fábricas, los bancos o la energía, pasa a ser de todos, gestionado por el Estado o por los propios trabajadores.",
+"p": 0.25
+},
+{
+"scene": "soc",
+"d": "Puede haber pequeños negocios, como tu panadería, pero la idea es repartir la riqueza para que nadie se quede sin lo *básico.",
+"s": "Puede haber pequeños negocios, como tu panadería, pero la idea es repartir la riqueza para que nadie se quede sin lo básico.",
+"p": 0.5
+},
+{
+"scene": "sdem",
+"d": "Y cuidado, porque en Europa se habla mucho de *socialdemocracia, que es otra cosa:",
+"s": "Y cuidado, porque en Europa se habla mucho de socialdemocracia, que es otra cosa:",
+"p": 0.2
+},
+{
+"scene": "sdem",
+"d": "la panadería es tuya y compites libremente, pero pagas bastantes *impuestos,",
+"s": "la panadería es tuya y compites libremente, pero pagas bastantes impuestos,",
+"p": 0.15
+},
+{
+"scene": "sdem",
+"d": "y con ese dinero se pagan la *sanidad, la *educación y las *pensiones.",
+"s": "y con ese dinero se pagan la sanidad, la educación y las pensiones.",
+"p": 0.25
+},
+{
+"scene": "sdem",
+"d": "Es el modelo de *Suecia o *Dinamarca.",
+"s": "Es el modelo de Suecia o Dinamarca.",
+"p": 0.5
+},
+{
+"scene": "mix",
+"d": "Y aquí viene lo curioso: casi ningún país es *puro.",
+"s": "Y aquí viene lo curioso: casi ningún país es puro.",
+"p": 0.3
+},
+{
+"scene": "mix",
+"d": "En *España, el Estado gasta unos *45 euros de cada cien que produce el país.",
+"s": "En España, el Estado gasta unos cuarenta y cinco euros de cada cien que produce el país.",
+"p": 0.25
+},
+{
+"scene": "mix",
+"d": "En *Francia, más de *57.",
+"s": "En Francia, más de cincuenta y siete.",
+"p": 0.25
+},
+{
+"scene": "mix",
+"d": "Y *China, con un partido comunista en el poder, tiene millones de empresas *privadas.",
+"s": "Y China, con un partido comunista en el poder, tiene millones de empresas privadas.",
+"p": 0.5
+},
+{
+"scene": "end",
+"d": "Así que la pregunta no es capitalismo sí o no, sino cuánto *mercado y cuánto *Estado.",
+"s": "Así que la pregunta no es capitalismo sí o no, sino cuánto mercado y cuánto Estado.",
+"p": 0.3
+},
+{
+"scene": "end",
+"d": "¿Tú dónde pondrías la línea? Te leo en comentarios.",
+"s": "¿Tú dónde pondrías la línea? Te leo en comentarios.",
+"p": 0.3
+}
+]
