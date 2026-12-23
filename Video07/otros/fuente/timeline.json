@@ -1,0 +1,204 @@
+[
+{
+"scene": "hook",
+"d": "¿Qué pasaría si *España y *Portugal fueran *un *solo *país?",
+"s": "¿Qué pasaría si España y Portugal fueran un solo país?",
+"p": 0.35,
+"t0": 0.0,
+"t1": 3.291,
+"w": [
+0.0,
+0.145,
+0.655,
+0.836,
+1.164,
+1.236,
+1.818,
+2.255,
+2.473,
+2.764
+]
+},
+{
+"scene": "pop",
+"d": "Seríamos *61 *millones de personas: más que *Italia.",
+"s": "Seríamos 61 millones de personas: más que Italia.",
+"p": 0.35,
+"t0": 3.709,
+"t1": 7.018,
+"w": [
+3.709,
+4.218,
+4.582,
+5.236,
+5.309,
+6.255,
+6.436,
+6.545
+]
+},
+{
+"scene": "gdp",
+"d": "Juntos moveríamos casi *2 *billones de *euros al año.",
+"s": "Juntos moveríamos casi 2 billones de euros al año.",
+"p": 0.35,
+"t0": 7.491,
+"t1": 10.4,
+"w": [
+7.491,
+7.927,
+8.509,
+8.873,
+9.091,
+9.6,
+9.709,
+10.036,
+10.145
+]
+},
+{
+"scene": "mep",
+"d": "Y en el Parlamento Europeo sumaríamos *82 *escaños: uno más que *Francia.",
+"s": "Y en el Parlamento Europeo sumaríamos 82 escaños: uno más que Francia.",
+"p": 0.35,
+"t0": 10.764,
+"t1": 15.018,
+"w": [
+10.764,
+10.873,
+10.982,
+11.055,
+11.491,
+12.0,
+12.582,
+13.055,
+14.182,
+14.364,
+14.509,
+14.618
+]
+},
+{
+"scene": "prob",
+"d": "¿El *problema? España tiene *rey; Portugal es una *república.",
+"s": "¿El problema? España tiene rey; Portugal es una república.",
+"p": 0.35,
+"t0": 15.491,
+"t1": 19.318,
+"w": [
+15.491,
+15.709,
+16.509,
+17.018,
+17.382,
+17.927,
+18.4,
+18.618,
+18.764
+]
+},
+{
+"scene": "wage",
+"d": "Y su salario mínimo es *301 *euros más *bajo.",
+"s": "Y su salario mínimo es 301 euros más bajo.",
+"p": 0.35,
+"t0": 19.709,
+"t1": 22.382,
+"w": [
+19.709,
+19.782,
+19.927,
+20.255,
+20.655,
+20.873,
+21.455,
+21.927,
+22.073
+]
+},
+{
+"scene": "hist",
+"d": "Pero lo más fuerte es que *ya *pasó.",
+"s": "Pero lo más fuerte es que ya pasó.",
+"p": 0.35,
+"t0": 22.836,
+"t1": 24.727,
+"w": [
+22.836,
+23.127,
+23.236,
+23.418,
+23.927,
+24.073,
+24.218,
+24.436
+]
+},
+{
+"scene": "hist",
+"d": "Desde *1580 compartimos *rey durante *60 *años. Y acabó en *guerra.",
+"s": "Desde 1580 compartimos rey durante 60 años. Y acabó en guerra.",
+"p": 0.35,
+"t0": 25.236,
+"t1": 29.955,
+"w": [
+25.236,
+25.527,
+26.345,
+27.2,
+27.418,
+27.782,
+28.291,
+29.018,
+29.164,
+29.455,
+29.6
+]
+},
+{
+"scene": "poll",
+"d": "Aun así, en 2016, el *68% de los *portugueses apoyaba algún tipo de *unión política.",
+"s": "Aun así, en 2016, el 68% de los portugueses apoyaba algún tipo de unión política.",
+"p": 0.35,
+"t0": 30.4,
+"t1": 36.109,
+"w": [
+30.4,
+30.618,
+31.055,
+31.2,
+32.145,
+32.291,
+33.309,
+33.455,
+33.6,
+34.182,
+34.727,
+34.982,
+35.236,
+35.345,
+35.636
+]
+},
+{
+"scene": "vote",
+"d": "¿Tú votarías *sí o *no? ¿Y la *capital: *Madrid o *Lisboa?",
+"s": "¿Tú votarías sí o no? ¿Y la capital: Madrid o Lisboa?",
+"p": 0.35,
+"t0": 36.509,
+"t1": 40.591,
+"w": [
+36.509,
+36.873,
+37.527,
+37.818,
+37.964,
+38.545,
+38.655,
+38.764,
+39.564,
+40.073,
+40.182
+]
+}
+]
