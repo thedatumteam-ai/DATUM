@@ -191,7 +191,7 @@ function tag(text) {
 }
 
 // subtitles: word timings
-const SPOKEN = { '104': 'ciento cuatro' };
+const SPOKEN = { '50:': 'cincuenta', '62%': 'sesenta y dos por ciento', '15%': 'quince por ciento', '100.000': 'cien mil', '5.000': 'cinco mil', '300.000': 'trescientos mil', '10.000': 'diez mil', '4%': 'cuatro por ciento' };
 const WORDS = [];
 TL.forEach(s => {
   const toks = s.d.split(/\s+/).map(w => ({ hl: w.startsWith('*'), w: w.replace(/^\*/, '') }));
@@ -200,7 +200,7 @@ TL.forEach(s => {
   let acc = 0; const dur = s.t1 - s.t0;
   const chunks = []; let cur = [], len = 0;
   toks.forEach((o, i) => {
-    o.t = s.t0 + dur * acc / tot; acc += wts[i];
+    o.t = s.w ? s.w[i] : s.t0 + dur * acc / tot; acc += wts[i];
     if (cur.length && (len + o.w.length > 17 || cur.length >= 3)) { chunks.push(cur); cur = []; len = 0; }
     cur.push(o); len += o.w.length + 1;
     if (/[.,:?]$/.test(o.w) && cur.length >= 2) { chunks.push(cur); cur = []; len = 0; }

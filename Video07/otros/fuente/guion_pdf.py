@@ -14,22 +14,23 @@ B=ParagraphStyle('b',fontName='DV',fontSize=9.5,leading=13)
 BB=ParagraphStyle('bb',parent=B,fontName='DVB')
 S=ParagraphStyle('s',fontName='DVB',fontSize=12,spaceBefore=10,spaceAfter=4,textColor=GOLD)
 rows=[
-("0:00–0:08","Gancho","¿Qué pasaría si mañana, de repente, se acabara todo el petróleo del mundo? No en cincuenta años. Mañana.","Barril dorado que se vacía hasta el 0 %; «EN 50 AÑOS» tachado y sello «MAÑANA»."),
-("0:08–0:16","Cuánto usamos","El mundo consume unos ciento cuatro millones de barriles al día. Eso es como vaciar más de seis mil piscinas olímpicas… cada día.","Contador hasta 104 MILLONES DE BARRILES (1 barril = 159 litros); cuadrícula de piscinas que se llena; sello «CADA DÍA»."),
-("0:16–0:29","Hora 1: transporte","Lo primero que se para es el transporte. La mayoría de los coches, camiones, barcos y aviones funcionan con derivados del petróleo. Las gasolineras cierran, los aeropuertos se quedan en tierra y los puertos se paran.","Tarjetas de coches, camiones, barcos y aviones; después gasolineras CERRADO, aeropuertos CANCELADO y puertos PARADO."),
-("0:29–0:39","Día 3: comida","Y sin camiones, en pocos días los supermercados empiezan a vaciarse. Los tractores no arrancan, la comida no llega a las ciudades y lo que llega se encarece muchísimo.","Camión tachado y estantería que se vacía; tractor que no arranca, ruta cortada a la ciudad y flecha de precios disparada."),
-("0:39–0:49","No solo combustible","Pero el petróleo no es solo combustible. Está en el plástico, en la ropa sintética, en el asfalto, en los neumáticos y en muchos medicamentos y material de hospital.","Barril en el centro con plástico, ropa, asfalto, neumáticos y medicamentos alrededor; «+ MATERIAL DE HOSPITAL»."),
-("0:49–1:01","Quién pierde","Los primeros en hundirse serían los países que viven de venderlo, como Arabia Saudí, Rusia o Venezuela. Y también los que lo compran casi todo fuera… como España, que prácticamente no produce petróleo.","Mapa: Arabia Saudí, Rusia y Venezuela pasan de dorado a rojo con sus banderas; zoom a España con las rutas de importación cortadas."),
-("1:01–1:13","Quién aguanta","¿Quién aguantaría mejor? Los que ya generan su energía sin él: Islandia, con su energía geotérmica, Francia, con la nuclear, o España en la electricidad, donde las renovables ya producen más de la mitad.","Tarjetas con bandera: Islandia (geotérmica), Francia (nuclear) y España (renovables, gráfico circular del 57 %)."),
-("1:13–1:25","Cierre","Tranquilo: el petróleo no se va a acabar mañana. Pero este ejercicio demuestra lo mucho que dependemos de él. ¿Qué crees que echarías de menos primero? Te leo en comentarios.","El barril se vuelve a llenar; «¿QUÉ ECHARÍAS DE MENOS PRIMERO?» con coche, viajar, plástico y medicinas; logo DATUM."),
+("0:00–0:04","Gancho","¿Qué pasaría si España y Portugal fueran un solo país?","España (dorado) y Portugal (verde) separados; se juntan de golpe y la frontera desaparece: UN SOLO PAÍS."),
+("0:04–0:07","Población","Seríamos 61 millones de personas: más que Italia.","Contador hasta 61 millones y ranking: Alemania 83,5; Francia 69,1; España + Portugal 61; Italia 58,9."),
+("0:07–0:11","Economía","Juntos moveríamos casi 2 billones de euros al año.","Torre de 20 monedas: 1,69 billones de España y 0,31 de Portugal."),
+("0:11–0:15","Poder en Europa","Y en el Parlamento Europeo sumaríamos 82 escaños: uno más que Francia.","Hemiciclo de 720 escaños: 61 + 21 = 82 frente a 81. Aviso: el reparto se renegociaría."),
+("0:15–0:20","El problema","¿El problema? España tiene rey; Portugal es una república.","Pantalla partida: corona y MONARQUÍA frente a REPÚBLICA."),
+("0:20–0:23","Los sueldos","Y su salario mínimo es 301 euros más bajo.","Barras 1.221 € y 920 € (14 pagas, bruto): −301 €."),
+("0:23–0:30","Giro histórico","Pero lo más fuerte es que ya pasó. Desde 1580 compartimos rey durante 60 años. Y acabó en guerra.","YA PASÓ; contador 1580–1640 con corona; la frontera se rompe en rojo: GUERRA, 1640–1668."),
+("0:30–0:36","Dato sorpresa","Aun así, en 2016, el 68 % de los portugueses apoyaba algún tipo de unión política.","100 figuras, 68 en verde, con la fuente en pantalla."),
+("0:36–0:42","Cierre","¿Tú votarías sí o no? ¿Y la capital: Madrid o Lisboa?","Botones SÍ / NO, chinchetas en Madrid y Lisboa y logo DATUM."),
 ]
 doc=SimpleDocTemplate(sys.argv[1],pagesize=A4,leftMargin=40,rightMargin=40,topMargin=40,bottomMargin=40,title='DATUM · Vídeo 07')
-st=[Paragraph('DATUM · VÍDEO 07',K),Paragraph('¿Qué pasaría si se acabara el petróleo mañana?',H),
-Paragraph('Duración: 1:25 · Formato vertical 1080x1920 · Voz: ElevenLabs Danny · Animación (sin imágenes IA)',B),Spacer(1,8)]
+st=[Paragraph('DATUM · VÍDEO 07',K),Paragraph('¿Qué pasaría si España y Portugal fueran un solo país?',H),
+Paragraph('Duración: 0:42 · Formato vertical 1080x1920 · Voz: ElevenLabs Danny · Animación (sin imágenes IA)',B),Spacer(1,8)]
 data=[[Paragraph(x,BB) for x in ('Tiempo','Bloque','Narración','En pantalla')]]+[[Paragraph(a,B),Paragraph(b,BB),Paragraph(c,B),Paragraph(d,B)] for a,b,c,d in rows]
 t=Table(data,colWidths=[64,80,207,164],repeatRows=1)
 t.setStyle(TableStyle([('BACKGROUND',(0,0),(-1,0),colors.HexColor('#F3E7BF')),('GRID',(0,0),(-1,-1),0.4,colors.HexColor('#BBBBBB')),('VALIGN',(0,0),(-1,-1),'TOP'),('LEFTPADDING',(0,0),(-1,-1),5),('RIGHTPADDING',(0,0),(-1,-1),5)]))
 st+=[t,Paragraph('Fuentes',S)]
-for f in ['Consumo mundial de petróleo ≈ 104 millones de barriles al día en 2025: Agencia Internacional de la Energía (IEA), Oil Market Report.','Piscinas: 104 millones de barriles × 159 litros ÷ 2,5 millones de litros por piscina olímpica ≈ 6.600 al día.','Mayores productores (EE. UU., Arabia Saudí, Rusia): Administración de Información Energética de EE. UU. (EIA).','Electricidad renovable en España: 57 % en 2025, Red Eléctrica.']:
+for f in ['Población a 1 de enero de 2026 (España 49.590.099; Portugal 11.424.031; Italia 58.942.828; Francia 69.112.309; Alemania 83.467.117): Eurostat, vía Toute l’Europe. Portugal, confirmado por el INE portugués.','PIB de 2025 (España 1,687 billones de euros; Portugal 0,307; suma 1,994): Eurostat, vía Destatis.','Escaños 2024–2029 (España 61, Portugal 21, Francia 81): Decisión (UE) 2023/2061 y Parlamento Europeo. Es una suma de los escaños actuales; con un país nuevo habría que renegociar el reparto.','Salario mínimo de 2026, 14 pagas: España 1.221 € (La Moncloa); Portugal 920 € (Eurofound).','Unión dinástica de 1580 a 1640 (Felipe II, Felipe III y Felipe IV) y guerra hasta 1668. Compartían rey, pero eran reinos separados con sus propias leyes.','68 % de los portugueses a favor de avanzar hacia alguna forma de unión política ibérica: Barómetro de la Imagen de España, Real Instituto Elcano, julio de 2016. Es un dato de hace diez años y así se dice en el vídeo.']:
     st.append(Paragraph('• '+f,B))
 doc.build(st)
