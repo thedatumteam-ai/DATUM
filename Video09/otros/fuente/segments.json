@@ -1,0 +1,170 @@
+[
+{
+"scene": "hook",
+"d": "*Diez *años y *medio.",
+"s": "Diez años y medio.",
+"p": 0.3
+},
+{
+"scene": "hook",
+"d": "Eso tardarías en comprarte un *piso en *España… sin gastar *ni *un *euro.",
+"s": "Eso tardarías en comprarte un piso en España… sin gastar ni un euro.",
+"p": 0.4
+},
+{
+"scene": "hook",
+"d": "Y en *Alemania, donde los pisos son *más *caros, tardan *menos.",
+"s": "Y en Alemania, donde los pisos son más caros, tardan menos.",
+"p": 0.3
+},
+{
+"scene": "hook",
+"d": "Te lo *explico.",
+"s": "Te lo explico.",
+"p": 0.5
+},
+{
+"scene": "cuenta",
+"d": "Un piso nuevo de *70 *metros cuadrados en España cuesta de media unos *285.000 *euros.",
+"s": "Un piso nuevo de setenta metros cuadrados en España cuesta de media unos doscientos ochenta y cinco mil euros.",
+"p": 0.3
+},
+{
+"scene": "cuenta",
+"d": "El *sueldo *medio, ya sin impuestos, ronda los *27.000 euros al año.",
+"s": "El sueldo medio, ya sin impuestos, ronda los veintisiete mil euros al año.",
+"p": 0.3
+},
+{
+"scene": "cuenta",
+"d": "*Diez *años y *medio de sueldo entero.",
+"s": "Diez años y medio de sueldo entero.",
+"p": 0.2
+},
+{
+"scene": "cuenta",
+"d": "Sin *comer, sin pagar la *luz, sin *nada.",
+"s": "Sin comer, sin pagar la luz, sin nada.",
+"p": 0.5
+},
+{
+"scene": "ale",
+"d": "En *Alemania ese mismo piso cuesta unos *364.000 euros.",
+"s": "En Alemania ese mismo piso cuesta unos trescientos sesenta y cuatro mil euros.",
+"p": 0.2
+},
+{
+"scene": "ale",
+"d": "Casi *80.000 *más.",
+"s": "Casi ochenta mil más.",
+"p": 0.3
+},
+{
+"scene": "ale",
+"d": "Pero un alemán cobra unos *36.500 limpios al año.",
+"s": "Pero un alemán cobra unos treinta y seis mil quinientos limpios al año.",
+"p": 0.2
+},
+{
+"scene": "ale",
+"d": "Resultado: *diez *años. *Menos que nosotros.",
+"s": "Resultado: diez años. Menos que nosotros.",
+"p": 0.4
+},
+{
+"scene": "mapa",
+"d": "En *Países *Bajos y *Austria, menos de *nueve.",
+"s": "En Países Bajos y Austria, menos de nueve.",
+"p": 0.2
+},
+{
+"scene": "mapa",
+"d": "Y en *Italia, menos de *siete.",
+"s": "Y en Italia, menos de siete.",
+"p": 0.4
+},
+{
+"scene": "mapa",
+"d": "¿Y *Portugal? *Dieciséis *años.",
+"s": "¿Y Portugal? Dieciséis años.",
+"p": 0.2
+},
+{
+"scene": "mapa",
+"d": "Allí los pisos nuevos son incluso *más *caros que en España… y los sueldos, *más *bajos.",
+"s": "Allí los pisos nuevos son incluso más caros que en España… y los sueldos, más bajos.",
+"p": 0.4
+},
+{
+"scene": "mapa",
+"d": "Y el peor de la lista: *Chequia.",
+"s": "Y el peor de la lista: Chequia.",
+"p": 0.2
+},
+{
+"scene": "mapa",
+"d": "*Dieciocho *años de sueldo para un piso.",
+"s": "Dieciocho años de sueldo para un piso.",
+"p": 0.5
+},
+{
+"scene": "porque",
+"d": "¿Por *qué?",
+"s": "¿Por qué?",
+"p": 0.2
+},
+{
+"scene": "porque",
+"d": "En un año, los pisos nuevos en España subieron casi un *9%.",
+"s": "En un año, los pisos nuevos en España subieron casi un nueve por ciento.",
+"p": 0.2
+},
+{
+"scene": "porque",
+"d": "El sueldo, solo un *2,6%.",
+"s": "El sueldo, solo un dos coma seis.",
+"p": 0.4
+},
+{
+"scene": "porque",
+"d": "Y se construye *poquísimo: menos de *dos viviendas nuevas al año por cada *mil habitantes,",
+"s": "Y se construye poquísimo: menos de dos viviendas nuevas al año por cada mil habitantes,",
+"p": 0.2
+},
+{
+"scene": "porque",
+"d": "de lo *más *bajo de *Europa.",
+"s": "de lo más bajo de Europa.",
+"p": 0.5
+},
+{
+"scene": "cierre",
+"d": "Y esto es la *media.",
+"s": "Y esto es la media.",
+"p": 0.2
+},
+{
+"scene": "cierre",
+"d": "Con el sueldo medio español, en *Madrid serían casi *dieciséis años.",
+"s": "Con el sueldo medio español, en Madrid serían casi dieciséis años.",
+"p": 0.2
+},
+{
+"scene": "cierre",
+"d": "En *Barcelona, casi *veintiuno.",
+"s": "En Barcelona, casi veintiuno.",
+"p": 0.5
+},
+{
+"scene": "cierre",
+"d": "¿Y tú? ¿Cuántos años te costaría *a *ti?",
+"s": "¿Y tú? ¿Cuántos años te costaría a ti?",
+"p": 0.2
+},
+{
+"scene": "cierre",
+"d": "Te leo en *comentarios.",
+"s": "Te leo en comentarios.",
+"p": 0.3
+}
+]
